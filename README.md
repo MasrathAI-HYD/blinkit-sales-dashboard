@@ -31,4 +31,4 @@ This project presents an interactive Power BI sales dashboard analyzing Blinkit 
 1. Prioritize stock availability and replenishment for high-performing item categories and Supermarket tiers.
 2. Audit lower-performing Grocery Store segments to lift average order value and ratings.
 3. Review fat-content labeling and targeted promotions in slower-moving segments.
-4.
+  
