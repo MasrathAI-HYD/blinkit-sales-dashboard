@@ -4,7 +4,9 @@
 This project presents an interactive Power BI sales dashboard analyzing Blinkit retail performance across item categories, fat content segments, and outlet types/sizes for stakeholders and mentors reviewing sales and customer ratings.
 
 ## 2. Dataset
-- **Source File:** `Sales_Orders_Dataset-2` (stored in `data/`).
+- - **Source File:** `BlinkIT Grocery Data.xlsx` (currently at repository root; move to `data/` if reorganizing).
+  
+
 - **Scope:** Unedited raw dataset used as the source for Power BI modeling, KPI calculations, and slicer-driven exploration.
 
 ## 3. Data Preparation
@@ -23,11 +25,11 @@ This project presents an interactive Power BI sales dashboard analyzing Blinkit 
 
 ## 6. Key Findings & Recommendations
 ### Key Findings
-1. **Unfiltered Baseline:** Total Sales stands at `1.20M`, Average Sales at `140.99`, Total Items at `1.559K`, and Average Rating at `3.92`.
+1. **Unfiltered Baseline: ** Total Sales stands at '1.20M, Average Sales at '140.99, Total Items at '1.559K, and Average Rating at `3.92
 2. **Category & Fat Content Mix:** Revenue concentration across item types and `Item Fat Content` split are visible in the bar and donut visuals.
-3. **Outlet Segmentation:** `Outlet Type` and `Outlet Size` slicers enable direct comparison across store formats.
+3. **Outlet Segmentation: ** `Outlet Type and Outlet Size slicers enable direct comparison across store formats.
 
-### Recommendations
+### Recommendations 
 1. Prioritize stock availability and replenishment for high-performing item categories and Supermarket tiers.
 2. Audit lower-performing Grocery Store segments to lift average order value and ratings.
 3. Review fat-content labeling and targeted promotions in slower-moving segments.
